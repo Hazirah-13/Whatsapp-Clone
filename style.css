@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* CENTER PAGE */
+.page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ccc;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 320px;
+    height: 650px;
+    border: 2px solid black;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    background: #e5ddd5;
+}
+
+/* HEADER */
+.header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 60px;
+    background: green;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.right i {
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.profile {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+/* CHAT AREA */
+.chat {
+    position: absolute;
+    top: 60px;
+    bottom: 60px;
+    width: 100%;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+/* DATE */
+.date {
+    position: sticky;
+    top: 0;
+    background: lightgreen;
+    text-align: center;
+    padding: 5px;
+    margin: 10px auto;
+    width: fit-content;
+    border-radius: 10px;
+}
+
+/* MESSAGES */
+.msg {
+    max-width: 70%;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 10px;
+}
+
+.left-msg {
+    background: white;
+}
+
+.right-msg {
+    background: lightgreen;
+    margin-left: auto;
+}
+
+/* BOTTOM INPUT */
+.bottom {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+    background: #ddd;
+
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    gap: 5px;
+}
+
+.bottom input {
+    flex: 1;
+    padding: 5px;
+    border-radius: 15px;
+    border: none;
+}
+
+/* MIC BUTTON */
+.mic {
+    background: green;
+    color: white;
+    padding: 8px;
+    border-radius: 50%;
+}
